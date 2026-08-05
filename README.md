@@ -14,7 +14,7 @@ Official logos for the **go-virtio** organization.
 - **GitHub avatar** 512 px — `avatar/`
 - **Social preview** 1280×640 (repo banner) — `social/`
 
-## Repos (10)
+## Repos (9)
 
 | | repo |
 |---|---|
@@ -26,8 +26,12 @@ Official logos for the **go-virtio** organization.
 | <img src="avatar/go-virtio-input.png" width="48"> | `input` |
 | <img src="avatar/go-virtio-net.png" width="48"> | `net` |
 | <img src="avatar/go-virtio-rng.png" width="48"> | `rng` |
-| <img src="avatar/go-virtio-scsi.png" width="48"> | `scsi` |
 | <img src="avatar/go-virtio-vsock.png" width="48"> | `vsock` |
+
+`scsi` assets exist under `avatar/`/`icns/`/`ico/`/`social/` but there is
+no `go-virtio/scsi` repo yet; they are not listed above until one exists.
+`sound`, `venus`, `validate` and `common` do not yet have dedicated
+icon/social assets in this repo.
 
 ---
 *Auto-generated assets — rounded square badge, line glyph, color / white / black variants.*
